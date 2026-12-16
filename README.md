@@ -1,4 +1,5 @@
-> ARCHIVED 2026-08-26. Canonical: https://github.com/szl-holdings/szl-forge (per repo description); former docs-site content consolidated into https://github.com/szl-holdings/a11oy-net. Statements below are historical, kept for provenance.
+> **Restored 2026-12-16 and consolidated.** The maintained copy of this repository now lives in [szl-holdings/szl-forge → `cookbook/`](https://github.com/szl-holdings/szl-forge/tree/main/cookbook) (consolidation PR: https://github.com/szl-holdings/szl-forge/pull/903). This repository is kept, public, as the historical record; make new changes in szl-forge.
+
 
 > **SZL Holdings** · Doctrine v11 · Λ = Conjecture 1 (advisory, never "green"/theorem) · canonical [a-11-oy.com](https://a-11-oy.com)
 
@@ -12,7 +13,6 @@
 
 # SZL Cookbook
 
-> **DEPRECATED — recipe pages migrated to [`szl-holdings/docs-site`](https://github.com/szl-holdings/docs-site/tree/main/docs/cookbook/recipes) (published through [GitHub Pages](https://szl-holdings.github.io/docs-site/cookbook/)).** This repo remains active only as the source of record for runnable code trees; it is not archived. See [`DEPRECATED.md`](./DEPRECATED.md).
 
 **The first-touch resource for using the SZL platform.**
 Worked recipes with explicit evidence states and runnable code where the repository includes it.
